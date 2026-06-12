@@ -2,16 +2,16 @@ class YtDlpDirect< Formula
 
   desc "A youtube-dl fork with additional features and fixes"
   homepage "https://github.com/yt-dlp/yt-dlp"
-  url "https://github.com/yt-dlp/yt-dlp/releases/download/2025.02.19/yt-dlp"
-  sha256 "a18843c75b04756ed1d8e261b54de8b7ddf918f73134175d5acab745455dcbc8"
+  url "https://github.com/yt-dlp/yt-dlp/releases/download/2026.06.09/yt-dlp"
+  sha256 "e5d57466682cfa9d61e9cf7c8a4f09b00f4a62af37d3bbdc4bcffdf63615feac"
   license "Unlicense"
 
   $ytldlp_binary = "yt-dlp"
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/yt-dlp/yt-dlp/releases/download/2025.02.19/yt-dlp_linux"
-      sha256 "a3e45133e1960a2ecc3c575b8470ab0d48a52bd92eb1ee3b4b82698fb9a2fc48"
+      url "https://github.com/yt-dlp/yt-dlp/releases/download/2026.06.09/yt-dlp_linux"
+      sha256 "bf8aac79b72287a6d2043074415132558b43743a8f9461a22b0141e90f16ce66"
       $ytldlp_binary = "yt-dlp_linux"
     end
 
