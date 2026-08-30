@@ -6,23 +6,25 @@ class QdigDirect < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/natesales/q/releases/download/v0.19.10/q_0.19.10_darwin_arm64.tar.gz"
-      sha256 "fac9a07cd949988f3797089ee352b0a297f354c2ef953a72c0da4564b0e40a50"
+      url "https://github.com/natesales/q/releases/download/v0.19.12/q_0.19.12_darwin_arm64.tar.gz"
+      sha256 "4ac106c317d96199c9b684b1093d7ed0e5bc4e008081cd86d3f017826b437faa"
     end
 
     if Hardware::CPU.intel?
-      url "https://github.com/natesales/q/releases/download/v0.19.10/q_0.19.10_darwin_amd64.tar.gz"
-      sha256 "a9a49f48f61be0ffd4cf931e5b9e4030d73a599082afd64bdfc9dd2eee0ce651"
+      url "https://github.com/natesales/q/releases/download/v0.19.12/q_0.19.12_darwin_amd64.tar.gz"
+      sha256 "ddab1798213840510556558d5f7e66fe66dd2b239bc7cd4c3d5fc5b916b6ec15"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/natesales/q/releases/download/v0.19.10/q_0.19.10_linux_amd64.tar.gz"
-      sha256 "415c12186ba205054a554e6abf0d57ab0712ba9aef64046d6e3dc4ce774db6b6"
+      url "https://github.com/natesales/q/releases/download/v0.19.12/q_0.19.12_linux_amd64.tar.gz"
+      sha256 "4adfaa55594a68d8aec60348aaa6345d5232701a1c05ac144ad3fd12dc291f7a"
     end
   end
 
+
+  conflicts_with "q", because: "you should try the version in homebrew-core first"
 
   # conflicts with existing but deprecated "q" package, so rename binary
   def install
