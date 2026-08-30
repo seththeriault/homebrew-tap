@@ -1,7 +1,7 @@
 class QdigDirect < Formula
   desc "A tiny command line DNS client with support for UDP, TCP, DoT, DoH, DoQ and ODoH."
   homepage "https://github.com/natesales/q"
-  version "0.19.10"
+  version "0.19.12"
   license "GPL-3.0-only"
 
   on_macos do
